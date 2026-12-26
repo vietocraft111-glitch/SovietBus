@@ -1,0 +1,34 @@
+name: SovietBus
+version: '${project.version}'
+main: ru.sovietbus.SovietBusPlugin
+api-version: '1.21'
+authors: [ SovietBusDev ]
+description: Детализированный советский городской автобус без ресурс-пака
+
+commands:
+  bus:
+    description: Управление советскими автобусами
+    usage: /bus <create|remove|menu|color|list|info|reload|trust|untrust|access>
+    permission: sovietbus.use
+
+permissions:
+  sovietbus.admin:
+    description: Полный доступ ко всем автобусам и командам
+    default: op
+    children:
+      sovietbus.create: true
+      sovietbus.drive: true
+      sovietbus.color: true
+      sovietbus.use: true
+  sovietbus.create:
+    description: Создание и удаление своих автобусов
+    default: op
+  sovietbus.drive:
+    description: Вождение автобуса
+    default: true
+  sovietbus.color:
+    description: Изменение окраски автобуса
+    default: true
+  sovietbus.use:
+    description: Посадка в автобус и базовые команды
+    default: true

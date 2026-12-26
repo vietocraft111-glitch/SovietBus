@@ -1,0 +1,59 @@
+physics:
+  max-speed: 0.45
+  max-reverse-speed: 0.16
+  acceleration: 0.018
+  braking: 0.035
+  friction: 0.008
+  turn-speed: 2.8
+  uphill-factor: 0.65
+  tick-interval: 1
+
+collisions:
+  enabled: true
+  step-height: 1.05
+  impact-damping: 0.0
+
+doors:
+  animation-ticks: 10
+  auto-close-on-drive: true
+  block-drive-when-open: true
+
+sounds:
+  enabled: true
+  volume: 0.85
+  engine-tick-interval: 6
+
+limits:
+  max-buses-per-player: 3
+  max-buses-total: 50
+  require-drive-permission: true
+
+colors:
+  cream_red:
+    display-name: "Кремово-красный (Классика)"
+    primary: "RED_CONCRETE"
+    secondary: "SMOOTH_SANDSTONE"
+    roof: "WHITE_CONCRETE"
+    stripe: "RED_TERRACOTTA"
+    interior: "OAK_PLANKS"
+  blue_white:
+    display-name: "Голубой с белым"
+    primary: "LIGHT_BLUE_CONCRETE"
+    secondary: "WHITE_CONCRETE"
+    roof: "LIGHT_GRAY_CONCRETE"
+    stripe: "BLUE_CONCRETE"
+    interior: "BIRCH_PLANKS"
+  yellow:
+    display-name: "Жёлтый (ЛиАЗ-677)"
+    primary: "YELLOW_CONCRETE"
+    secondary: "YELLOW_TERRACOTTA"
+    roof: "WHITE_CONCRETE"
+    stripe: "ORANGE_CONCRETE"
+    interior: "SPRUCE_PLANKS"
+  green_cream:
+    display-name: "Зелёный с кремовым"
+    primary: "GREEN_CONCRETE"
+    secondary: "SMOOTH_SANDSTONE"
+    roof: "WHITE_CONCRETE"
+    stripe: "LIME_TERRACOTTA"
+    interior: "OAK_PLANKS"

@@ -1,0 +1,14 @@
+dimensions:
+  length: 10.0
+  width: 3.0
+  height: 3.75
+
+wheels:
+  front_left:  { x:  1.28, y: 0.50, z:  3.20, radius: 0.50, steerable: true }
+  front_right: { x: -1.28, y: 0.50, z:  3.20, radius: 0.50, steerable: true }
+  rear_left:   { x:  1.28, y: 0.50, z: -2.90, radius: 0.50, steerable: false }
+  rear_right:  { x: -1.28, y: 0.50, z: -2.90, radius: 0.50, steerable: false }
+
+doors:
+  front: { x: -1.42, y: 0.75, z:  3.60, width: 1.10, height: 2.05 }
+  rear:  { x: -1.42, y: 0.75, z: -1.80, width: 1.10, height: 2.05 }
